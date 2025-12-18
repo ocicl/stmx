@@ -1,0 +1,9 @@
+* stmx
+
+Composable Transactional Memory.
+
+|---------+------------------------------------------|
+| source  | git:https://github.com/cosmos72/stmx.git |
+| commit  | 95f7dea                                  |
+| systems | stmx                                     |
+|---------+------------------------------------------|
